@@ -15,3 +15,4 @@ Este espaço reúne minha jornada de estudos, organização de referências cien
 
 ### 🎓 Conquistas Recentes
 - **Microsoft Learn — Introdução à engenharia de prompts com o GitHub Copilot** *(Concluído em 29/11/2026)* — Método 4S, gestão de contexto e adaptação de LLMs (LoRA). [Ver resumo](https://github.com/MAGNUMATOS/estudos-biomedicina-neuro-microbioma/blob/main/04-ia-aplicada-a-pesquisa/microsoft-learn-prompts-github-copilot.md)
+- **Microsoft Learn — Estratégias avançadas de prompts para agentes de IA de produção** *(Concluído em 29/11/2026)* — Separação estrutural (XML) contra injeção de prompt, governança de segurança clínica e injeção dinâmica de contexto. [Ver resumo](https://github.com/MAGNUMATOS/estudos-biomedicina-neuro-microbioma/blob/main/04-ia-aplicada-a-pesquisa/microsoft-learn-prompts-agentes-producao.md)

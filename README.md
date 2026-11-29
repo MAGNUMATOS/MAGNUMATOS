@@ -1,16 +1,17 @@
-## Hi there 👋
+# Olá, eu sou Magnum Matos 👋
 
-<!--
-**MAGNUMATOS/MAGNUMATOS** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Biomedicina | Nutrição em Neuropsiquiatria | Neurociências & Microbioma | Inteligência Artificial (`@copyfire.technology`)**
 
-Here are some ideas to get you started:
+Este espaço reúne minha jornada de estudos, organização de referências científicas, engenharia de prompts e ferramentas aplicadas à pesquisa biomédica.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🔬 Áreas de Estudo & Pesquisa
+- **Neurociências e Dados:** interocepção, eixo cérebro-intestino e análise de dados biomédicos.
+- **Microbioma e Bioquímica:** microbiota intestinal, metabolismo e saúde mental.
+- **Biomedicina e Laboratório:** práticas laboratoriais e fundamentos diagnósticos.
+- **IA Aplicada à Pesquisa:** engenharia de prompts, fluxos de síntese científica e ferramentas abertas.
+
+### 📂 Repositório Principal de Estudos
+- **[Estudos em Biomedicina, Neurociências e Microbioma](https://github.com/MAGNUMATOS/estudos-biomedicina-neuro-microbioma):** fichas de leitura, anotações estruturadas e registros de evolução.
+
+### 🎓 Conquistas Recentes
+- **Microsoft Learn — Introdução à engenharia de prompts com o GitHub Copilot** *(Concluído em 29/11/2026)* — Método 4S, gestão de contexto e adaptação de LLMs (LoRA). [Ver resumo](https://github.com/MAGNUMATOS/estudos-biomedicina-neuro-microbioma/blob/main/04-ia-aplicada-a-pesquisa/microsoft-learn-prompts-github-copilot.md)

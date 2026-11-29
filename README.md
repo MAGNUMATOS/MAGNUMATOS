@@ -1,14 +1,3 @@
-No texto que você colou, há **repetições de blocos**, **marcadores vazios** (`- `), **títulos duplicados** e **dois pontos que ficaram de fora** no que você havia pedido antes:
-
-* **O que estava repetido/solto:** o bloco de *Conquistas Recentes*, o título *Generative AI for Beginners & Resumos de Engenharia de Prompts* repetido duas vezes, o item *Generative AI for Beginners (Lições 1–18)* duplicado e linhas vazias com `- `.
-* **O que estava faltando:**
-1. O módulo **Explore como o Microsoft Copilot Chat funciona** e **Preparar-se para usar a IA generativa no trabalho** (que apareceram na sua lista de 8 selos do perfil, mas não entraram na transcrição de 8 módulos).
-2. As trilhas/cursos **AI Agents for Beginners** (concluído), **Neurobiologia, Biologia Celular e Microbioma Gastrointestinal** (Coursera — em andamento) e **Fluência em IA para o Direito** (Jusratio Academy — concluído em 11/2026), além da sua formação/especializações.
-
-
-
-Abaixo está o **`README.md` completo, limpo e organizado**, sem duplicidade e com tudo no lugar certo:
-
 ```markdown
 # Olá, eu sou Magnum Matos 👋
 
@@ -58,5 +47,3 @@ Este espaço reúne minha jornada de estudos, organização de referências cien
 - **MBA em Gestão da Produção** — UNOPAR & **Bacharelado em Administração**.
 
 ```
-
-Se você quiser fazer algum ajuste fino (como tirar alguma formação ou incluir o link do arquivo consolidado das 18 lições quando você salvar ele), é só falar.
